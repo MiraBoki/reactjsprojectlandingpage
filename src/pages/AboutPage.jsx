@@ -17,7 +17,8 @@ const AboutPage = ()=>{
 
             try{
 
-                const response = await fetch("http://localhost:5000/api/abouts");
+                // const response = await fetch("https://localhost:5000/api/abouts");
+                const response = await fetch("https://reactjsexpressbackendserver.onrender.com/api/abouts");
 
                 if(!response.ok){
                     throw new Error("Response is not ok state.")

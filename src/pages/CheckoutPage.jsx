@@ -116,7 +116,7 @@ const CheckoutPage = ()=>{
 
            try{
 
-                const res = await axios.post(`http://localhost:5000/api/payments/bank`,formData,{
+                const res = await axios.post(`https://reactjsexpressbackendserver.onrender.com/api/payments/bank`,formData,{
                     headers:{"Content-Type":"multipart/form-data"}
                 });
 
@@ -182,7 +182,11 @@ const CheckoutPage = ()=>{
 
             try{
 
-                const { data } = await axios.post("http://localhost:5000/create-payment-intent",{
+                // const { data } = await axios.post("http://localhost:5000/create-payment-intent",{
+                //     amount:gdtotal
+                // });
+
+                const { data } = await axios.post("https://reactjsexpressbackendserver.onrender.com/create-payment-intent",{
                     amount:gdtotal
                 });
 
